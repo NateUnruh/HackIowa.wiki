@@ -16,10 +16,11 @@ DJI Matrice M210 RTK V2: https://www.dji.com/matrice-200-series-v2/info#specs
 - Operating Temperature:-4° to 122° F (-20° to 50° C)
 - Able for Autonomous and Remote Control
 
-DJI Matrice 600 Pro: https://www.dji.com/matrice600-pro/info#specs
+^^^ DJI Matrice 600 Pro: https://www.dji.com/matrice600-pro/info#specs
 - Dimensions:1668 mm × 1518 mm × 727 mm with propellers, frame arms and GPS mount unfolded (including landing gear)
 - Max Wind Resistance 8m/s
 - Max Speed : 40 mph
+- Payload:6 kg
 - Hovering Time* (with six TB48S batteries):No payload: 38 min, 5.5 kg payload: 18 min
 - Operating Temperature	14° Fto 104° F (-10° C to 40° C)
 
@@ -31,7 +32,7 @@ DJI Matrice 100 (Remote):https://www.dji.com/matrice100/info#specs
 - Max Speed: 22 m/s
 - Max Time: 40 mins
 
-DJI Inspire 2: https://www.dji.com/inspire-2/info#specs
+^^^ DJI Inspire 2: https://www.dji.com/inspire-2/info#specs
 - Max Takeoff Weight:9.37lbs (4250 g)
 - Max Wind Speed Resistance:10 m/s
 - Max Flight Time:Approx. 27min (with Zenmuse X4S)
