@@ -20,7 +20,7 @@ DJI Matrice M210 RTK V2: https://www.dji.com/matrice-200-series-v2/info#specs
 - Dimensions:1668 mm × 1518 mm × 727 mm with propellers, frame arms and GPS mount unfolded (including landing gear)
 - Max Wind Resistance 8m/s
 - Max Speed : 40 mph
-- Payload:6 kg
+- Payload:12.1254 pounds
 - Hovering Time* (with six TB48S batteries):No payload: 38 min, 5.5 kg payload: 18 min
 - Operating Temperature	14° Fto 104° F (-10° C to 40° C)
 
