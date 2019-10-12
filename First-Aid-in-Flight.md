@@ -33,7 +33,7 @@ DJI Matrice 100 (Remote):https://www.dji.com/matrice100/info#specs
 - Max Time: 40 mins
 
 ^^^ DJI Inspire 2: https://www.dji.com/inspire-2/info#specs
-- Max Takeoff Weight:9.37lbs (4250 g)
+- Max Takeoff Weight:2 lbs
 - Max Wind Speed Resistance:10 m/s
 - Max Flight Time:Approx. 27min (with Zenmuse X4S)
 - Operating Temperature:-4° to 104° F (-20° to 40° C)
