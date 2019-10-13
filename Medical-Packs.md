@@ -5,7 +5,7 @@ One of the necessary items for First Aid in Flight is diverse medical packs. Med
 
 **MedPack 0**
 * Medical Tape
-   ** Scissors
+* * Scissors
 
 
 **MedPack 1**
