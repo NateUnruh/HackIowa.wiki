@@ -25,5 +25,5 @@ Our Team researched many different products of DJI's to find the best 4 drones t
 - Max Flight Time: Approx. 27 min 
 - Max Speed: 58 mph 
 
-## Drones Used for First Aid in Flight
+### Drones Used for First Aid in Flight
 In the end, two drones come out on top with good numbers all around. The DJI Inspire 2 and the DJI Matrice 600 Pro. Our team implemented these two drones for the Iowa City area. 
