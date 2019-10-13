@@ -1,1 +1,1 @@
-![](LogoLong.png)
+![](https://github.com/NateUnruh/HackIowa/blob/master/src/LogoLong.png)
