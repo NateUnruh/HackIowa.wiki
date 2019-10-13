@@ -14,6 +14,7 @@ One of the necessary items for First Aid in Flight is diverse medical packs. Med
 * [Instructions Manual](), 25 Grams
 
 ** Price of MedPack 1: $16 **
+
 ** Weight of MedPack 1: 392.67 Grams **
 
 **MedPack 0**
@@ -24,6 +25,7 @@ One of the necessary items for First Aid in Flight is diverse medical packs. Med
 * [CPr Mask](https://www.amazon.com/CPR-Mask-Bonus-keychain-One-Way/dp/B074BH9MRJ/ref=sr_1_3?keywords=cpr+mask&qid=1570931692&sr=8-3), 141.748 Grams, $9
 
 ** Price of MedPack 0: $2,477 **
+
 ** Weight of MedPack 0: 2791.145 **
 
 Every MedPack has a custom weight that it must keep under. Our team has calculated every weight and price of each item. Labeled on every item, there is the weight and approximate price next to them. Our team wants to make sure these MedPacks are light, efficient, and cost effective. 
