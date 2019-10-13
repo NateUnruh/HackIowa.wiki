@@ -15,6 +15,7 @@ One of the necessary items for First Aid in Flight is diverse medical packs. Med
 * [Pain Killer](https://www.amazon.com/Advil-Capsules-Individually-Ibuprofen-Temporary/dp/B0006SW71G/ref=sr_1_1_sspa?keywords=pain%2Bkillers&qid=1570931090&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzT1lJUFVPSk9FMFhCJmVuY3J5cHRlZElkPUEwOTI3NjQwM0RaU1JZSEoxTTI1MCZlbmNyeXB0ZWRBZElkPUEwMDY1MDM5MUUyMUo1R0tISlVSRSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1), 1.502525 Grams, $1
 * [Instructions Manual](), 25 Grams
 
+Price: $16, 
 
 **MedPack 0**
 * [Narcom/Narcan](https://time.com/5229870/naloxone-surgeon-general-cost-where-buy/), 181.437 Grams, $140
