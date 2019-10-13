@@ -10,4 +10,4 @@ In our society, everywhere we go is densely packed. We put ourselves in many dif
 ### Our Project
 Our team wanted a service for the local community to quickly and easily access medical needs when the time comes. In Iowa City, there are 14 primary Emergency Service Provider Locations, ranging from University of Iowa Hospital to the Police Station. Each location will have several different [MedPacks](Medical-Packs), [Drones](Drone-Research), and supplies. When a 911 call is in action, the operator will call out the closest drone to them with the proper [MedPack](Medical-Packs) to help them while they wait for Emergency Medical Services to arrive. But our team is developing a community web page that our community can access these drones for smaller emergencies. 
 
-Using the code given in the Github, the prototype is accessible.
+Using the code given in the [Github](https://github.com/NateUnruh/HackIowa), the prototype is accessible.
