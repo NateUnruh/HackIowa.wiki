@@ -2,7 +2,7 @@
 First Aid in Flight cares about how we station our drones. Our team wants to put drones in places that will be beneficial to the area around them and to be efficient with their area. The location of the drone stations are at Emergency Services Provides like Hospitals, Police Stations, Fire Stations, and Ambulances. Below is the map of all locations and location names. 
 
 ### **Location Map**
-![](image.png)
+![](https://github.com/NateUnruh/HackIowa/blob/master/src/image.png)
 
 ### **List of all Stations**
 - [Mercy Hospital](https://goo.gl/maps/YBHHYsow2KeEUuNs5)
