@@ -1,4 +1,4 @@
-# Welcome to First Aid in Flight Project Home page
+# Welcome to First Aid in Flight Project Home Page
 
 ### About Us
 First Aid in Flight consists of 4 unique individuals with a burning passion to start something new, create something innovative, and help our community. Our team consists of [Addison Armstrong](https://www.linkedin.com/in/addison-armstrong/), [Kayla Felderman](https://www.linkedin.com/in/kayla-felderman-240b41152/), [Nate Unruh](https://www.linkedin.com/in/nathaniel-unruh-384b7318a/), and [Ram Teja Sajja](https://www.linkedin.com/in/ram-teja-sajja-80a5ba16a/). This project was born on the Twelfth of October, 2019, during University of Iowa's Hackathon. 
