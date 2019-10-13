@@ -4,13 +4,13 @@ Drones are the most essential part of the First Aid in Flight project. These dro
 Our Team researched many different products of DJI's to find the best 4 drones that could work for our project. Below, the four drones are listed with information about them that pertains to First Aid in Flight.
 
 [**DJI Matrice M210 RTK V2**:](https://www.dji.com/matrice-200-series-v2/info#specs)
-- Max Payload: 1230 g
+- Max Payload: 1230 grams
 - Max Flight Time: 28.5 mins
 - Max Speed: 43 mph
 
 
 [**DJI Matrice 600 Pro**:](https://www.dji.com/matrice600-pro/info#specs)
-- Max Payload: 5500 pounds
+- Max Payload: 5500 grams
 - Max Flight Time: 26 mins
 - Max Speed : 40 mph
 
