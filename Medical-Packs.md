@@ -24,4 +24,6 @@ Price: $16,
 * [Inhaler](https://www.goodrx.com/blog/heres-why-asthma-inhalers-are-so-expensive/), 100 Grams, $380
 * [CPr Mask](https://www.amazon.com/CPR-Mask-Bonus-keychain-One-Way/dp/B074BH9MRJ/ref=sr_1_3?keywords=cpr+mask&qid=1570931692&sr=8-3), 141.748 Grams, $9
 
+Price of MedPack 0: $2,477
+
 Every MedPack has a custom weight that it must keep under. Our team has calculated every weight and price of each item. Labeled on every item, there is the weight and approximate price next to them. Our team wants to make sure these MedPacks are light, efficient, and cost effective. 
